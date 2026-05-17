@@ -1,0 +1,19 @@
+{
+  "version": 0.6,
+  "generator": "firmanerede supplement4 selector",
+  "elements": [
+    {
+      "type": "node",
+      "id": 3818652907,
+      "lat": 36.5838205,
+      "lon": 36.1688436,
+      "tags": {
+        "name": "Vefa Çiftlik",
+        "organic": "only",
+        "shop": "supermarket",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    }
+  ]
+}

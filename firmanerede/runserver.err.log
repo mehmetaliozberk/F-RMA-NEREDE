@@ -1,0 +1,21 @@
+Watching for file changes with StatReloader
+[15/May/2026 23:02:38] "GET / HTTP/1.1" 200 49158
+[15/May/2026 23:02:38,448] - Broken pipe from ('127.0.0.1', 59500)
+[15/May/2026 23:02:52] "GET / HTTP/1.1" 200 49158
+[15/May/2026 23:02:54,569] - Broken pipe from ('127.0.0.1', 59512)
+[15/May/2026 23:03:48] "GET / HTTP/1.1" 200 49158
+[15/May/2026 23:03:48,814] - Broken pipe from ('127.0.0.1', 52819)
+[15/May/2026 23:16:36] "GET / HTTP/1.1" 200 49158
+[15/May/2026 23:16:36] "GET / HTTP/1.1" 200 49158
+[15/May/2026 23:16:44] "GET / HTTP/1.1" 200 49158
+[15/May/2026 23:16:44,749] - Broken pipe from ('127.0.0.1', 57577)
+[15/May/2026 23:29:24] "GET / HTTP/1.1" 200 59747
+[15/May/2026 23:29:24] "GET / HTTP/1.1" 200 59747
+C:\Users\Monster\Documents\New project\firmanerede\core\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Monster\Documents\New project\firmanerede\core\admin.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Monster\Documents\New project\firmanerede\core\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\Monster\Documents\New project\firmanerede\core\urls.py changed, reloading.
+Watching for file changes with StatReloader

@@ -1,0 +1,954 @@
+{
+  "version": 0.6,
+  "generator": "firmanerede supplement2 selector",
+  "elements": [
+    {
+      "type": "node",
+      "id": 11372664907,
+      "lat": 36.1906642,
+      "lon": 36.1553977,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Harbiye Meze"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12080233634,
+      "lat": 36.2681294,
+      "lon": 36.2295072,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Hanımeli Tavukçuluk",
+        "operator": "Erpiliç",
+        "shop": "butcher"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11390420732,
+      "lat": 36.2192972,
+      "lon": 36.1849233,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "amenity": "fast_food",
+        "cuisine": "kebab",
+        "name": "Görüroğlu Kebap Kasap"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994611,
+      "center": {
+        "lat": 36.0836762,
+        "lon": 35.9814308
+      },
+      "tags": {
+        "amenity": "bank",
+        "brand": "Garanti Bankası",
+        "brand:wikidata": "Q322962",
+        "building": "yes",
+        "name": "Garanti Bankası",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11373191925,
+      "lat": 36.2580609,
+      "lon": 36.1784158,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "Esmresso Coffee Co.",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1130552246,
+      "center": {
+        "lat": 36.9415846,
+        "lon": 36.2144195
+      },
+      "tags": {
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Erzin Devlet Hastanesi",
+        "operator": "Sağlık Bakanlığı",
+        "operator:wikidata": "Q4294365",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392393545,
+      "lat": 36.1625105,
+      "lon": 36.1393908,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Emmoğlu Baklava",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11391505222,
+      "lat": 36.2340942,
+      "lon": 36.2036257,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Emin Tatlı",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392399362,
+      "lat": 36.1632054,
+      "lon": 36.1393004,
+      "tags": {
+        "addr:city": "Hatay",
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Dönerci Tacettin Usta",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12080252167,
+      "lat": 36.2679632,
+      "lon": 36.2294388,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Dönerci",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11370655483,
+      "lat": 36.3382204,
+      "lon": 36.2006342,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Dilara Restorant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11295783770,
+      "lat": 36.078234,
+      "lon": 35.9538166,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Dervisan kir bahçesi",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9139812483,
+      "lat": 36.2186689,
+      "lon": 36.1578485,
+      "tags": {
+        "addr:district": "Hatay",
+        "brand": "BİM",
+        "brand:wikidata": "Q1022075",
+        "brand:wikipedia": "en:Bim (company)",
+        "check_date": "2023-02-12",
+        "fixme": "resurvey after recovery",
+        "name": "BiM",
+        "note": "Ürgenpaşa Mah. Yüzbaşı Asım Cad. Enes, Apt. No 30",
+        "shop": "supermarket",
+        "source": "SafeGraph",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11391497014,
+      "lat": 36.2373031,
+      "lon": 36.2091191,
+      "tags": {
+        "addr:city": "Hatay",
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Baklava Market",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7929215055,
+      "lat": 36.5691027,
+      "lon": 36.1508065,
+      "tags": {
+        "amenity": "fuel",
+        "brand": "BP",
+        "brand:wikidata": "Q152057",
+        "brand:wikipedia": "en:BP",
+        "fixme": "check brand, BP in Turkey is acquired by Petrol Ofisi. Don't delete fixme if still BP please.",
+        "name": "BP",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12201019205,
+      "lat": 36.8365862,
+      "lon": 36.2082964,
+      "tags": {
+        "amenity": "fuel",
+        "brand": "BP",
+        "brand:wikidata": "Q152057",
+        "fixme": "check brand, BP in Turkey is acquired by Petrol Ofisi. Don't delete fixme if still BP please.",
+        "name": "BP",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7931666039,
+      "lat": 36.2684535,
+      "lon": 36.5680705,
+      "tags": {
+        "amenity": "bank",
+        "brand": "Akbank",
+        "brand:wikidata": "Q416624",
+        "brand:wikipedia": "tr:Akbank",
+        "name": "Akbank",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12080256544,
+      "lat": 36.2677294,
+      "lon": 36.2292755,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Akasya Unlu Mamulleri",
+        "operator": "Fırın",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 368967173,
+      "center": {
+        "lat": 36.1971611,
+        "lon": 36.1599399
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Şükrü Kanatlı Vergi Dairesi",
+        "office": "government",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994608,
+      "center": {
+        "lat": 36.0834965,
+        "lon": 35.9817642
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "Şerif Arat İpekçilik",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 462388017,
+      "center": {
+        "lat": 36.1979342,
+        "lon": 36.1577599
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Şehoğlu Apartmanı",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 462388018,
+      "center": {
+        "lat": 36.1977297,
+        "lon": 36.1577541
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Şehoğlu Apartmanı",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 463021632,
+      "center": {
+        "lat": 36.0828623,
+        "lon": 35.9810112
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "Şaban Fırıncı Plaza",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12293440861,
+      "lat": 36.5932549,
+      "lon": 36.1780583,
+      "tags": {
+        "harbour": "yes",
+        "leisure": "marina",
+        "name": "İskenderun Balıkçı Barınağı",
+        "name:ar": "ميناء الإسكندرونة للصيد",
+        "name:tr": "İskenderun Balıkçı Barınağı",
+        "seamark:harbour:category": "marina",
+        "seamark:type": "harbour",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 494790944,
+      "center": {
+        "lat": 36.0843519,
+        "lon": 35.9730964
+      },
+      "tags": {
+        "building": "yes",
+        "name": "İpek Motorsiklet",
+        "shop": "car_parts",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11372654641,
+      "lat": 36.1946615,
+      "lon": 36.1577409,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "İnci Büfe",
+        "shop": "kiosk"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994605,
+      "center": {
+        "lat": 36.0830349,
+        "lon": 35.9813487
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "İmren züccaciye",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11370700276,
+      "lat": 36.3551647,
+      "lon": 36.2245768,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "İlhan Ticaret",
+        "shop": "trade"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490996173,
+      "center": {
+        "lat": 36.0757175,
+        "lon": 35.9487058
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "çapa resturant",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392362321,
+      "lat": 36.1614844,
+      "lon": 36.1408328,
+      "tags": {
+        "addr:city": "Hatay",
+        "clothes": "uniforma;okulkiyafeti",
+        "name": "Öztürk Tekstil",
+        "shop": "clothes",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11370641112,
+      "lat": 36.3361197,
+      "lon": 36.2001982,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Öztoprak Pastanesi",
+        "shop": "pastry"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392376532,
+      "lat": 36.1635028,
+      "lon": 36.1393936,
+      "tags": {
+        "addr:city": "Hatay",
+        "name": "Öztoprak Pastanesi",
+        "shop": "pastry",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11391480325,
+      "lat": 36.2354808,
+      "lon": 36.2060767,
+      "tags": {
+        "name": "Özkan Erkek Kuaförü",
+        "shop": "hairdresser",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8894483190,
+      "lat": 36.5684075,
+      "lon": 36.1602343,
+      "tags": {
+        "craft": "cleaning",
+        "name": "Özen Temizlik",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1126641800,
+      "center": {
+        "lat": 36.5557663,
+        "lon": 36.1573265
+      },
+      "tags": {
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Özel Palmiye Hastanesi",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1139297314,
+      "center": {
+        "lat": 36.1966765,
+        "lon": 36.1638492
+      },
+      "tags": {
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "birthing_centre",
+        "healthcare:speciality": "maternity;emergency;gynaecology",
+        "name": "Özel Mozaik Kadın Hastalıkları ve Doğum Merkezi",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 392203426,
+      "center": {
+        "lat": 36.5005736,
+        "lon": 36.3530993
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Özel Kırıkhan Bilim Hastanesi",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1141900788,
+      "center": {
+        "lat": 36.1968384,
+        "lon": 36.1641023
+      },
+      "tags": {
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "optometrist",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Özel Antakya Göz Hastanesi",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11371031621,
+      "lat": 36.2582809,
+      "lon": 36.1782076,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "addr:postcode": "31000",
+        "name": "Öksüzler Şekerleme",
+        "shop": "nutrition_supplements"
+      }
+    },
+    {
+      "type": "way",
+      "id": 462871792,
+      "center": {
+        "lat": 36.1251571,
+        "lon": 35.9187656
+      },
+      "tags": {
+        "building": "hotel",
+        "name": "Ögretmenevi",
+        "tourism": "hotel",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11204709251,
+      "lat": 36.1230901,
+      "lon": 35.920792,
+      "tags": {
+        "amenity": "food_court",
+        "name": "ÇÖKMEZ RETURANT",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11381993854,
+      "lat": 36.2464506,
+      "lon": 36.15461,
+      "tags": {
+        "addr:city": "Hatay",
+        "name": "Çağdaş Market Tavuk Süt Ürünleri",
+        "shop": "convenience",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 494790941,
+      "center": {
+        "lat": 36.0892282,
+        "lon": 35.9620659
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Çakmak Market",
+        "shop": "convenience",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994641,
+      "center": {
+        "lat": 36.0856726,
+        "lon": 35.97999
+      },
+      "tags": {
+        "amenity": "ice_cream",
+        "building": "yes",
+        "name": "uğur dondurma",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994637,
+      "center": {
+        "lat": 36.0850123,
+        "lon": 35.9795835
+      },
+      "tags": {
+        "building": "yes",
+        "name": "tavukçu",
+        "shop": "deli",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1336202540,
+      "center": {
+        "lat": 36.7629753,
+        "lon": 36.2047927
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "seyri deniz kır düğün salonu",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12359527614,
+      "lat": 36.7629769,
+      "lon": 36.2048039,
+      "tags": {
+        "amenity": "cafe",
+        "name": "seyri deniz açık düğün alanı",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994624,
+      "center": {
+        "lat": 36.0845305,
+        "lon": 35.9794648
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "opera pastanesi",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 491592144,
+      "center": {
+        "lat": 36.0885367,
+        "lon": 35.9428645
+      },
+      "tags": {
+        "building": "yes",
+        "name": "mkü carette carettea takip merkezi",
+        "office": "research",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994620,
+      "center": {
+        "lat": 36.0846894,
+        "lon": 35.9798993
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "mis künefe",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994659,
+      "center": {
+        "lat": 36.0865494,
+        "lon": 35.9789466
+      },
+      "tags": {
+        "building": "yes",
+        "name": "meşhur market",
+        "shop": "convenience",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490996172,
+      "center": {
+        "lat": 36.0749473,
+        "lon": 35.9495745
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "kel sabitin yeri",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994657,
+      "center": {
+        "lat": 36.0863728,
+        "lon": 35.9791119
+      },
+      "tags": {
+        "building": "yes",
+        "name": "kardeşler giyim",
+        "shop": "clothes",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994623,
+      "center": {
+        "lat": 36.0847676,
+        "lon": 35.9800388
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "gülşen büfe",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994621,
+      "center": {
+        "lat": 36.084728,
+        "lon": 35.9799098
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "dibek kuyumcusu",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490996171,
+      "center": {
+        "lat": 36.0740854,
+        "lon": 35.9499415
+      },
+      "tags": {
+        "amenity": "food_court",
+        "building": "yes",
+        "name": "dalyan resturant",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4577915324,
+      "lat": 36.1974516,
+      "lon": 36.1582225,
+      "tags": {
+        "amenity": "cafe",
+        "name": "cric crac",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11145877466,
+      "lat": 36.2087279,
+      "lon": 36.1721398,
+      "tags": {
+        "amenity": "fuel",
+        "name": "cemali petrol",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 491587983,
+      "center": {
+        "lat": 36.0890212,
+        "lon": 35.9787825
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "bizim ev yemejleri",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1142987275,
+      "center": {
+        "lat": 36.3944681,
+        "lon": 36.5407218
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "akpet-Kadir Sürmeli Petrol",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12080300209,
+      "lat": 36.2692261,
+      "lon": 36.2302345,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Zehra Güzellik Mağazası",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392380899,
+      "lat": 36.1630747,
+      "lon": 36.1392637,
+      "tags": {
+        "addr:city": "Hatay",
+        "name": "Zafer Cep Teknik",
+        "shop": "mobile_phone",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490994633,
+      "center": {
+        "lat": 36.0849362,
+        "lon": 35.9801705
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "Yılmaz iletişim",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11370609829,
+      "lat": 36.3342664,
+      "lon": 36.1999273,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Yılmaz Kundura",
+        "shop": "shoes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11370600452,
+      "lat": 36.3355791,
+      "lon": 36.2001204,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Yıldırım İşitme Cihazları Satış",
+        "shop": "medical_supply"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11391442520,
+      "lat": 36.2336696,
+      "lon": 36.2029235,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Yüksel Erkek Kuaförü",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "way",
+      "id": 462392120,
+      "center": {
+        "lat": 36.1972233,
+        "lon": 36.1584634
+      },
+      "tags": {
+        "building": "apartments",
+        "name": "Yuvam Apartmanı",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11383644420,
+      "lat": 36.249855,
+      "lon": 36.1553358,
+      "tags": {
+        "addr:city": "Hatay",
+        "name": "Yusuf Erkek Berberi",
+        "shop": "hairdresser",
+        "addr:district": "Hatay"
+      }
+    }
+  ]
+}

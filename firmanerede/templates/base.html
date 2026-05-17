@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Firma Nerede | Hatay İşletme Rehberi{% endblock %}</title>
+    <meta name="description" content="Hatay yerel işletme rehberi: kategori, ilçe, görsel ve harita destekli firma arama.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    {% block extra_head %}{% endblock %}
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+    <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+            <a href="{% url 'core:index' %}" class="flex items-center gap-3">
+                <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-sky-600 text-lg font-black text-white">FN</span>
+                <span>
+                    <span class="block text-lg font-bold tracking-tight">Firma Nerede</span>
+                    <span class="block text-xs font-medium text-slate-500">Hatay işletme rehberi</span>
+                </span>
+            </a>
+            <div class="flex items-center gap-2 text-sm font-semibold text-slate-600">
+                <a href="{% url 'core:business_list' %}" class="rounded-lg px-3 py-2 hover:bg-slate-100 hover:text-slate-950">Firmalar</a>
+                <a href="/admin/" class="rounded-lg bg-slate-900 px-3 py-2 text-white hover:bg-slate-700">Yönetim</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="mt-16 border-t border-slate-200 bg-white">
+        <div class="mx-auto grid max-w-7xl gap-6 px-4 py-8 text-sm text-slate-600 sm:px-6 md:grid-cols-3 lg:px-8">
+            <div>
+                <p class="font-bold text-slate-900">Firma Nerede</p>
+                <p class="mt-2 leading-6">Hatay'daki yerel işletmeleri kategori, ilçe, görsel ve konum bilgisiyle keşfet.</p>
+            </div>
+            <div>
+                <p class="font-semibold text-slate-900">Kapsam</p>
+                <p class="mt-2 leading-6">Antakya, İskenderun, Defne, Arsuz ve Hatay'ın tüm ilçeleri için sade bir rehber altyapısı.</p>
+            </div>
+            <div class="md:text-right">
+                <p class="font-semibold text-slate-900">Veri Kaynağı</p>
+                <p class="mt-2 leading-6">OpenStreetMap, Wikimedia Commons ve manuel yönetim paneli girişlerine hazır yapı.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

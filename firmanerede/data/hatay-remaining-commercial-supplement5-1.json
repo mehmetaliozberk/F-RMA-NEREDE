@@ -1,0 +1,18 @@
+{
+  "version": 0.6,
+  "generator": "firmanerede supplement5 exact selector",
+  "elements": [
+    {
+      "type": "node",
+      "id": 11059051404,
+      "lat": 36.0893371,
+      "lon": 35.9666632,
+      "tags": {
+        "name": "ARAPOĞLU MARKET",
+        "shop": "convenience",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    }
+  ]
+}

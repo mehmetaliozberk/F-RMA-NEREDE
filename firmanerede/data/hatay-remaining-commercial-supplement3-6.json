@@ -1,0 +1,85 @@
+{
+  "version": 0.6,
+  "generator": "firmanerede supplement3 selector",
+  "elements": [
+    {
+      "type": "node",
+      "id": 10693473403,
+      "lat": 36.5719395,
+      "lon": 36.1685173,
+      "tags": {
+        "addr:district": "Hatay",
+        "amenity": "pharmacy",
+        "check_date": "2023-02-07",
+        "fixme": "resurvey after recovery",
+        "healthcare": "pharmacy",
+        "name": "Yonca Eczanesi",
+        "note": "Dumlupınar Mah. Pınarbaşı Cad.",
+        "source": "SafeGraph",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392401425,
+      "lat": 36.1628008,
+      "lon": 36.1392845,
+      "tags": {
+        "name": "Yolçatı Bakkaliyesi",
+        "shop": "convenience",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11392461181,
+      "lat": 36.1689431,
+      "lon": 36.140742,
+      "tags": {
+        "addr:city": "Hatay",
+        "name": "Yiğit Kahve Kuruyemiş Şekerleme",
+        "shop": "coffee",
+        "addr:district": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 468986202,
+      "center": {
+        "lat": 36.0896503,
+        "lon": 35.9779531
+      },
+      "tags": {
+        "building": "commercial",
+        "name": "Yeni Çarşı Binası",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12080266325,
+      "lat": 36.2689403,
+      "lon": 36.2299372,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Antakya",
+        "name": "Yaşam Life Kahve&Kuruyemiş",
+        "shop": "coffee"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12108259544,
+      "lat": 36.2707108,
+      "lon": 36.2319761,
+      "tags": {
+        "name": "Yamaner Tavukçuluk",
+        "shop": "butcher",
+        "addr:district": "Hatay",
+        "addr:city": "Hatay"
+      }
+    }
+  ]
+}

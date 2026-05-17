@@ -1,0 +1,1688 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-15T20:42:21Z",
+    "timestamp_areas_base": "2026-05-15T09:48:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 12969339151,
+      "lat": 36.415331,
+      "lon": 35.8964664,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "133",
+        "addr:neighbourhood": "Gözcüler",
+        "addr:street": "Cumhuriyet 3 cadde",
+        "amenity": "fast_food",
+        "cuisine": "chicken;döner;fast_food",
+        "name": "Napcaz Döner",
+        "opening_hours": "Mo-Su 11:00-01:00",
+        "operator": "Napcaz Döner",
+        "outdoor_seating": "yes",
+        "phone": "+90 535 443 43 31",
+        "website": "https://napcazdoner.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9873138575,
+      "lat": 36.5609349,
+      "lon": 36.1088443,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "15",
+        "addr:neighbourhood": "Karaağaç Şarkonak Mahallesi",
+        "addr:street": "537 Sokak",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Ed Coffee Station",
+        "opening_hours": "11:00-01:00",
+        "outdoor_seating": "yes",
+        "phone": "05373590681",
+        "website": "https://www.instagtam.com/edcoffeestation"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11089180475,
+      "lat": 36.5752922,
+      "lon": 36.1306549,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "20/A",
+        "addr:neighbourhood": "Karaağaç Övündük Mahallesi",
+        "addr:postcode": "31290",
+        "addr:street": "TMO Caddesi",
+        "brand": "Aremsis Holiday Resort",
+        "email": "bilgi@aremsisresort.com",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Aremsis Holiday Resort",
+        "phone": "+90 530 473 40 09",
+        "rooms": "120",
+        "tourism": "hotel",
+        "website": "https://aremsisresort.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11748168462,
+      "lat": 36.4152607,
+      "lon": 35.8963592,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "11",
+        "addr:neighbourhood": "Çetillik",
+        "addr:postcode": "31270",
+        "addr:street": "Gözcüler Mahallesi Cumhuriyet 3 Caddesi",
+        "amenity": "cafe",
+        "cuisine": "dessert;pasta",
+        "diet:healthy": "yes",
+        "diet:lactose_free": "yes",
+        "diet:organic": "yes",
+        "diet:vegan": "yes",
+        "name": "NUT HUNTER",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "outdoor_seating": "yes",
+        "phone": "+90 507 916 95 55",
+        "website": "https://www.trendyol.com/magaza/ol-ka-gida-m-428091?sst=0"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1139808225,
+      "center": {
+        "lat": 36.4109666,
+        "lon": 35.8855528
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "N0:20/1",
+        "addr:neighbourhood": "Uluçınar Mah.",
+        "addr:postcode": "31285",
+        "addr:street": "Akdeniz 6 Caddesi",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional;seafood;turkish",
+        "name": "Sarf Arsuz",
+        "opening_hours": "sunrise-sunset",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+905302619830",
+        "smoking": "outside",
+        "source": "microsoft/BuildingFootprints",
+        "toilets": "yes",
+        "website": "https://www.instagram.com/sarfarsuz/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13204779788,
+      "lat": 36.5828894,
+      "lon": 36.1416881,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "23/a",
+        "addr:neighbourhood": "Karaağaç Konarlı",
+        "addr:postcode": "31290",
+        "addr:street": "10153. Sk.",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop",
+        "name": "Pela Coffee & Ceramic",
+        "outdoor_seating": "yes",
+        "phone": "05355765957",
+        "website": "https://pelasanat.com.tr/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1519694410,
+      "lat": 36.3585075,
+      "lon": 35.8315319,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:housenumber": "64",
+        "addr:neighbourhood": "Konacık",
+        "addr:postcode": "31225",
+        "addr:street": "Kareaçay sokak",
+        "fee": "yes",
+        "name": "Orient Camping",
+        "phone": "+90 531 5980100",
+        "tourism": "camp_site",
+        "website": "http://www.orientcamping.com",
+        "addr:district": "Arsuz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13207290686,
+      "lat": 36.5502002,
+      "lon": 36.1108083,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "3/1",
+        "addr:neighbourhood": "Karaağaç Övündük",
+        "addr:postcode": "31290",
+        "addr:street": "743. Sk.",
+        "craft": "electrician",
+        "name": "Mecha Yapı ve Enerji",
+        "phone": "+90 531 377 10 50",
+        "website": "https://www.mechayapi.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13233805317,
+      "lat": 36.5502038,
+      "lon": 36.1107359,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "3",
+        "addr:neighbourhood": "Karaağaç Övündük",
+        "addr:postcode": "31290",
+        "addr:street": "743. Sk.",
+        "craft": "electrician",
+        "name": "Hakem Elektrik - Karaağaç",
+        "phone": "+90 531 377 10 50",
+        "website": "https://hakemelektrik.com.tr/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13597876115,
+      "lat": 36.4290472,
+      "lon": 35.9213782,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "11",
+        "addr:neighbourhood": "Gökmeydan Mah.",
+        "addr:postcode": "31285",
+        "addr:street": "126. Sokak",
+        "name": "Sedef's Bungalov & Suites",
+        "phone": "+90 543 646 31 31",
+        "tourism": "hotel",
+        "website": "https://www.sedefsbungalovsuites.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1089693764,
+      "center": {
+        "lat": 36.5689623,
+        "lon": 36.1336648
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "14",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:postcode": "31290",
+        "addr:street": "182 Sokak",
+        "amenity": "school",
+        "barrier": "wall",
+        "grades": "1-12",
+        "name": "Tek Kampüs Okulları",
+        "phone": "444 2 970",
+        "website": "https://tekkampusokullari.com"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1429997795,
+      "center": {
+        "lat": 36.3818827,
+        "lon": 35.863709
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "20",
+        "addr:neighbourhood": "Avcılarsuyu",
+        "addr:postcode": "31200",
+        "addr:street": "Sırataşlar 3. Sokak",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Arsuz Bungalov & Tiny Houses",
+        "phone": "+90 535 979 34 01",
+        "tourism": "hotel",
+        "website": "https://arsuz-bungalov-tiny-houses.hotelrunner.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1482864561,
+      "center": {
+        "lat": 36.4290596,
+        "lon": 35.9214439
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "11",
+        "addr:neighbourhood": "Gökmeydan Mah.",
+        "addr:postcode": "31285",
+        "addr:street": "4243. Sok.",
+        "building": "yes",
+        "name": "Sedef's Bungalov & Suites",
+        "phone": "+90 543 646 31 31",
+        "tourism": "hotel",
+        "website": "https://www.sedefsbungalovsuites.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13050749738,
+      "lat": 36.4202383,
+      "lon": 35.9039371,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Çetillik",
+        "addr:street": "Cumhuriyet 3. Caddesi",
+        "alt_name": "Avukat Berkan Süleyman Horuz",
+        "name": "Horuz Avukatlık Bürosu",
+        "office": "lawyer",
+        "opening_hours": "Mo-Sa 09:00-18:00",
+        "phone": "+90 538 798 69 46",
+        "website": "https://www.horuzavukatlik.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265568227,
+      "center": {
+        "lat": 36.5779063,
+        "lon": 36.1540858
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:postcode": "31200",
+        "addr:street": "İbrahim Karaoğlanoğlu Caddesi",
+        "amenity": "university",
+        "education": "university",
+        "name": "İskenderun Teknik Üniversitesi",
+        "phone": "0326 613 56 00",
+        "website": "https://iste.edu.tr/",
+        "wikidata": "Q21523789",
+        "wikipedia": "tr:İskenderun Teknik Üniversitesi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1150242702,
+      "center": {
+        "lat": 36.5464026,
+        "lon": 36.1330496
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Nardüzü",
+        "addr:street": "185 Sokak",
+        "building": "warehouse",
+        "height": "12",
+        "name": "Cansu Antrepo",
+        "phone": "+90 326 613 56 52",
+        "roof:colour": "Kırmızı",
+        "website": "https://cansuantrepo.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13116450857,
+      "lat": 36.5651872,
+      "lon": 36.1179923,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "250/3",
+        "addr:neighbourhood": "Şarkonak",
+        "addr:postcode": "31290",
+        "addr:street": "Uğur Mumcu Caddesi",
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "Tarihi Han Ciğercisi",
+        "opening_hours": "24/7",
+        "phone": "+90 532 060 96 91"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11158777145,
+      "lat": 36.4129575,
+      "lon": 35.890739,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "26",
+        "addr:street": "iskender sayek caddesi",
+        "amenity": "fast_food",
+        "cuisine": "pizza;burger;chicken",
+        "drive_through": "no",
+        "name": "Nano Burger Arsuz",
+        "opening_hours": "17:00 - 01:00",
+        "operator": "Nano Burger Arsuz",
+        "outdoor_seating": "yes",
+        "phone": "0532 529 90 99"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13124776225,
+      "lat": 36.5583994,
+      "lon": 36.1078926,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "71",
+        "addr:neighbourhood": "Karaağaç Şarkonak",
+        "addr:postcode": "31200",
+        "addr:street": "Şehit Bedi Acar Caddesi",
+        "clothes": "women",
+        "contact:instagram": "https://www.instagram.com/bana.hersey.yakisir.butik/",
+        "name": "Bana Herşey Yakışır Giyim Mağazası",
+        "not:name": "Bana Her Şey Yakışır Giyim Mağazası",
+        "opening_hours": "09:00-21:00",
+        "phone": "+90 536 456 96 13",
+        "shop": "clothes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1143132938,
+      "center": {
+        "lat": 36.5797726,
+        "lon": 36.1387395
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "38",
+        "addr:neighbourhood": "Karaağaç Konarlı",
+        "addr:postcode": "31290",
+        "addr:street": "10 Nisan",
+        "amenity": "cafe",
+        "building": "yes",
+        "cuisine": "coffee_shop",
+        "name": "Artukbey Kahve Karaağaç",
+        "outdoor_seating": "yes",
+        "phone": "+90 534 558 99 49"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11394143870,
+      "lat": 36.4140005,
+      "lon": 35.8940157,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Uluçınar",
+        "addr:postcode": "31285",
+        "addr:street": "İskender Sayek Caddesi",
+        "male": "yes",
+        "name": "Erol Kızıldağ Kuaför",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "operator": "Erkek Kuaförü",
+        "payment:cash": "yes",
+        "phone": "0555 022 05 55",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13103158485,
+      "lat": 36.5515028,
+      "lon": 36.1112078,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "7/A",
+        "addr:neighbourhood": "Karaağaç Övündük",
+        "addr:postcode": "31290",
+        "addr:street": "Şehit Umut Sakaroğlu Caddesi",
+        "amenity": "events_venue",
+        "name": "Deniz Davet Evi",
+        "phone": "+90 532 059 93 29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13300475208,
+      "lat": 36.5611028,
+      "lon": 36.1080999,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "178",
+        "addr:neighbourhood": "Karaağaç Şarkonak Mahallesi",
+        "addr:postcode": "31290",
+        "addr:street": "Uğur Mumcu Caddesi",
+        "name": "Canımoğlu Pastanesi",
+        "phone": "+90 543 641 41 05",
+        "shop": "pastry"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13330129680,
+      "lat": 36.5745169,
+      "lon": 36.1362281,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "301",
+        "addr:neighbourhood": "Karaağaç Konarlı Mah.",
+        "addr:postcode": "31290",
+        "addr:street": "Uğur Mumcu Caddesi",
+        "amenity": "fast_food",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "name": "Popeyes",
+        "official_name": "Popeyes Louisiana Kitchen",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13330129681,
+      "lat": 36.5744388,
+      "lon": 36.1362025,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "301A",
+        "addr:neighbourhood": "Karaağaç Konarlı Mah.",
+        "addr:postcode": "31290",
+        "addr:street": "Uğur Mumcu Caddesi",
+        "amenity": "fast_food",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "name": "Burger King",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12059874274,
+      "lat": 36.5652243,
+      "lon": 36.1079316,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "113",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:street": "Akdeniz Caddesi",
+        "amenity": "restaurant",
+        "cuisine": "fish;kebab",
+        "name": "Şirinyer Restaurant",
+        "name:tr": "Şirinyer Balık Restoran"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13344697999,
+      "lat": 36.5754544,
+      "lon": 36.1451876,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "52/A",
+        "addr:neighbourhood": "Karaağaç Konarlı",
+        "addr:postcode": "31200",
+        "addr:street": "Ortayol Caddesi",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "Pizza Piri Karağaç Konarlı"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1139808193,
+      "center": {
+        "lat": 36.4112133,
+        "lon": 35.8859649
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "54 A",
+        "addr:neighbourhood": "Uluçınar Mah.",
+        "addr:postcode": "31285",
+        "addr:street": "Akdeniz 6 Caddesi",
+        "amenity": "bar",
+        "brewery": "yes",
+        "building": "roof",
+        "internet_access": "wlan",
+        "name": "Salud Gastro Pub Arsuz",
+        "opening_hours": "Mo-Su 08:00-24:00",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465268656,
+      "center": {
+        "lat": 36.5652744,
+        "lon": 36.1077547
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "113",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:street": "Akdeniz Caddesi",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "turkish;fish;kebab;chicken",
+        "name": "Şirinyer Restaurant"
+      }
+    },
+    {
+      "type": "way",
+      "id": 751119812,
+      "center": {
+        "lat": 36.392083,
+        "lon": 35.9051537
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "26",
+        "addr:neighbourhood": "Arpaçiftlik",
+        "addr:street": "Çiftlik Caddesi",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Arpaçiftlik Mahalelsi Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1426411177,
+      "center": {
+        "lat": 36.5553322,
+        "lon": 36.1424868
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:housenumber": "7",
+        "addr:neighbourhood": "Nardüzü",
+        "addr:postcode": "31290",
+        "addr:street": "10557. Sokak",
+        "amenity": "school",
+        "grades": "0-6",
+        "name": "Özel Pamuk İlkokulu",
+        "school": "primary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928822476,
+      "lat": 36.5520223,
+      "lon": 36.1110308,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Yasemin Eczanesi",
+        "phone": "+90 326 641 41 03",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928848412,
+      "lat": 36.5523087,
+      "lon": 36.1122246,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Deniz Eczanesi",
+        "phone": "+90 326 641 26 23",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10151540418,
+      "lat": 36.5523885,
+      "lon": 36.1115114,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Mavi Eczanesi",
+        "phone": "+90 553 767 50 80",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10151548618,
+      "lat": 36.5547481,
+      "lon": 36.1296408,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Nardüzü Eczanesi",
+        "phone": "+90 326 641 41 08",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10151549718,
+      "lat": 36.525937,
+      "lon": 36.1099437,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Ozan Eczanesi",
+        "phone": "+90 326 618 75 31",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10151549719,
+      "lat": 36.5510682,
+      "lon": 36.1504454,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Dalgıç Eczanesi",
+        "phone": "+90 326 618 84 85",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10151549820,
+      "lat": 36.5569628,
+      "lon": 36.1232169,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Şarkkonak Eczanesi",
+        "phone": "+90 326 641 22 98",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10152328117,
+      "lat": 36.567501,
+      "lon": 36.1452265,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Deveci Eczanesi",
+        "phone": "+90 326 616 00 50",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358117,
+      "lat": 36.3901934,
+      "lon": 35.9140072,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Alkan Eczanesi",
+        "phone": "+90 326 661 20 72",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358118,
+      "lat": 36.3930841,
+      "lon": 35.9110232,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Melis Eczanesi",
+        "phone": "+90 326 617 10 03",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358119,
+      "lat": 36.4110259,
+      "lon": 35.8902587,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Arsuz Eczanesi",
+        "phone": "+90 326 643 20 05",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358120,
+      "lat": 36.412297,
+      "lon": 35.8897604,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Lokman Eczanesi",
+        "phone": "+90 535 837 60 85",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358121,
+      "lat": 36.414674,
+      "lon": 35.9437701,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Belgin Eczanesi",
+        "phone": "+90 326 652 27 64",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358122,
+      "lat": 36.4156849,
+      "lon": 35.9440195,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Halk Eczanesi",
+        "phone": "+90 326 652 21 22",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358123,
+      "lat": 36.4336867,
+      "lon": 35.9224067,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Konak Eczanesi",
+        "phone": "+90 326 664 12 00",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358124,
+      "lat": 36.4620824,
+      "lon": 35.984575,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Pelin Eczanesi",
+        "phone": "+90 326 658 30 52",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358125,
+      "lat": 36.581403,
+      "lon": 36.1435218,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Vita Eczanesi",
+        "phone": "+90 326 640 00 00",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358217,
+      "lat": 36.3934593,
+      "lon": 35.9109022,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Şifa Eczanesi",
+        "phone": "+90 326 661 51 29",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358218,
+      "lat": 36.4120984,
+      "lon": 35.8896741,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Uluçınar Eczanesi",
+        "phone": "+90 326 643 23 99",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358219,
+      "lat": 36.4121042,
+      "lon": 35.8894457,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Onur Eczanesi",
+        "phone": "+90 326 643 34 78",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358317,
+      "lat": 36.4121128,
+      "lon": 35.8863946,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Köyiçi Eczanesi",
+        "phone": "+90 326 643 22 77",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358318,
+      "lat": 36.4317778,
+      "lon": 35.9205749,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Kerimoğlu Eczanesi",
+        "phone": "+90 326 664 11 66",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358319,
+      "lat": 36.4608136,
+      "lon": 35.9854785,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Yıldız Eczanesi",
+        "phone": "+90 326 658 36 19",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358417,
+      "lat": 36.4366904,
+      "lon": 35.9823417,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Ersözlü Eczanesi",
+        "phone": "+90 326 651 12 42",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10155358617,
+      "lat": 36.5791163,
+      "lon": 36.139672,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Emre Eczanesi",
+        "phone": "+90 326 641 51 11",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10697323504,
+      "lat": 36.4123919,
+      "lon": 35.8910675,
+      "tags": {
+        "addr:district": "Arsuz",
+        "check_date": "2023-02-07",
+        "fixme": "resurvey after recovery",
+        "name": "Leydi Pastanesi",
+        "note": "İskenderun Arsuz Yolu No:32",
+        "phone": "+903266433560",
+        "shop": "pastry",
+        "source": "SafeGraph",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11137620405,
+      "lat": 36.5675422,
+      "lon": 36.1457541,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Dural Eczanesi",
+        "phone": "+90 326 618 1292",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7022244288,
+      "lat": 36.4669062,
+      "lon": 35.9717742,
+      "tags": {
+        "addr:country": "TR",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Madenli mah.",
+        "addr:street": "Prof. İskender Sayek cad.",
+        "amenity": "fuel",
+        "brand": "Lukoil",
+        "fuel:benzin": "yes",
+        "fuel:diesel": "yes",
+        "fuel:ecto_diesel": "yes",
+        "fuel:euro_diesel": "yes",
+        "fuel:kurşunsuz_benzin_95_oktan": "yes",
+        "fuel:kırsal_motorin": "yes",
+        "fuel:lpg": "yes",
+        "name": "Baba Petrol",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 712502874,
+      "center": {
+        "lat": 36.5426311,
+        "lon": 36.0867471
+      },
+      "tags": {
+        "alt_name": "İskenderun Cezaevi",
+        "amenity": "prison",
+        "barrier": "wall",
+        "name": "İskenderun M Tipi Kapalı ve Açık Cezaevi",
+        "name:tr": "İskenderun M Tipi Kapalı ve Açık Cezaevi",
+        "source": "maxar Premium",
+        "website": "http://www.iskenderunmcik.adalet.gov.tr/",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 712502875,
+      "center": {
+        "lat": 36.5313412,
+        "lon": 36.0814599
+      },
+      "tags": {
+        "alt_name": "İskenderun Cezaevi",
+        "amenity": "prison",
+        "barrier": "wall",
+        "name": "İskenderun T Tipi Kapalı Cezaevi",
+        "website": "http://www.iskenderuntcik.adalet.gov.tr/",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11137646357,
+      "lat": 36.5656169,
+      "lon": 36.1117559,
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:postcode": "31290",
+        "addr:street": "Köyü Yolu",
+        "amenity": "cafe",
+        "name": "Navi Alem Cafe Bar Butik Restaurant",
+        "source": "microsoft/BuildingFootprints"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1112215807,
+      "center": {
+        "lat": 36.5687981,
+        "lon": 36.1333869
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:postcode": "31290",
+        "addr:street": "182 Sokak",
+        "building": "school",
+        "building:levels": "5",
+        "name": "Arsuz Özel Tek Kampüs İlkokulu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1112215808,
+      "center": {
+        "lat": 36.5687755,
+        "lon": 36.1336875
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:postcode": "31290",
+        "addr:street": "182 Sokak",
+        "building": "school",
+        "building:levels": "4",
+        "name": "Arsuz Özel Tek Kampüs Ortaokulu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1112215809,
+      "center": {
+        "lat": 36.5689774,
+        "lon": 36.133868
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Karaağaç",
+        "addr:postcode": "31290",
+        "addr:street": "182 Sokak",
+        "building": "school",
+        "building:levels": "5",
+        "name": "Arsuz Özel Tek Kampüs Anadolu / Fen Lisesi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1142246650,
+      "center": {
+        "lat": 36.5809222,
+        "lon": 36.1455386
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Karaağaç Konarlı Mahallesi",
+        "addr:street": "Ortayol Caddesi, 10145. Sokak",
+        "building": "apartments",
+        "building:levels": "4",
+        "name": "Melisa Ezgi Apt."
+      }
+    },
+    {
+      "type": "node",
+      "id": 5853557886,
+      "lat": 36.4124656,
+      "lon": 35.8860941,
+      "tags": {
+        "addr:street": "İskenderun-Arsuz yolu",
+        "name": "Yunus Otel",
+        "opening_hours": "24/7",
+        "tourism": "hotel",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3954695667,
+      "lat": 36.5673809,
+      "lon": 36.1481196,
+      "tags": {
+        "brand": "BİM",
+        "brand:wikidata": "Q1022075",
+        "brand:wikipedia": "en:Bim (company)",
+        "name": "BİM",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "shop": "supermarket",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 529345042,
+      "center": {
+        "lat": 36.3919079,
+        "lon": 35.9181841
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Gözcüler",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Gözcüler Mahallesi Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686231414,
+      "center": {
+        "lat": 36.2924397,
+        "lon": 35.7873481
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Kale",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "name": "Kale  Mahallesi Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 751123072,
+      "center": {
+        "lat": 36.4898455,
+        "lon": 36.0085613
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Aşağı Keperice",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Hacı Fatma Çam Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1140205754,
+      "center": {
+        "lat": 36.5472475,
+        "lon": 36.0735052
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Arpaderesi",
+        "building": "hotel",
+        "name": "Milena Otel",
+        "source": "microsoft/BuildingFootprints;local knowledge;aerial imagery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1140752940,
+      "center": {
+        "lat": 36.5089961,
+        "lon": 36.0495155
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Pirinçlil",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Pirinçlik Mahallesi Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1140784714,
+      "center": {
+        "lat": 36.3520203,
+        "lon": 35.8546434
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Tülek",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Maraşlar Camii",
+        "religion": "muslim",
+        "source": "microsoft/BuildingFootprints"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1141447777,
+      "center": {
+        "lat": 36.3608531,
+        "lon": 35.8694067
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Haymaseki",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Haymaseki Mahallesi Camii",
+        "religion": "muslim",
+        "source": "microsoft/BuildingFootprints"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1141746561,
+      "center": {
+        "lat": 36.4027258,
+        "lon": 35.9585716
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Beyköy",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Beyköy Mahallesi Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1211752452,
+      "center": {
+        "lat": 36.5032221,
+        "lon": 36.0830652
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Harlısu",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Harlısu Mahallesi Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1212448451,
+      "center": {
+        "lat": 36.5192837,
+        "lon": 36.0772055
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Arpaderesi",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Arpaderesi Mahallesi Cam",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1338806960,
+      "center": {
+        "lat": 36.3611758,
+        "lon": 35.8328218
+      },
+      "tags": {
+        "addr:city": "Hatay",
+        "addr:district": "Arsuz",
+        "addr:neighbourhood": "Konacık",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "denomination": "sunni",
+        "name": "Hacı Remzi Güngör Camii",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3503756836,
+      "lat": 36.3179843,
+      "lon": 35.7877556,
+      "tags": {
+        "man_made": "monitoring_station",
+        "monitoring:weather": "yes",
+        "name": "MGM Hatay radarı",
+        "operator": "MGM",
+        "weather:radar": "yes",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4135577414,
+      "lat": 36.4129125,
+      "lon": 35.885844,
+      "tags": {
+        "amenity": "police",
+        "name": "Arsuz Jandarma Karakolu",
+        "operator": "Jandarma",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4864605622,
+      "lat": 36.3566946,
+      "lon": 35.8172744,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "turkish",
+        "name": "öz balık",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6603189017,
+      "lat": 36.289282,
+      "lon": 35.789277,
+      "tags": {
+        "addr:province": "HATAY",
+        "communication:mobile_phone": "yes",
+        "height": "9",
+        "man_made": "mast",
+        "name": "HATKALEEW",
+        "operator": "ULAK",
+        "ref": "EW16H",
+        "tower:type": "communication",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928831815,
+      "lat": 36.5734319,
+      "lon": 36.1358182,
+      "tags": {
+        "brand": "Şok",
+        "brand:wikidata": "Q19613992",
+        "brand:wikipedia": "tr:Şok (market)",
+        "name": "Şok",
+        "shop": "supermarket",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928868062,
+      "lat": 36.5634829,
+      "lon": 36.1351413,
+      "tags": {
+        "amenity": "fuel",
+        "brand": "Shell",
+        "brand:wikidata": "Q110716465",
+        "name": "Shell",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9900741731,
+      "lat": 36.4089,
+      "lon": 35.8831,
+      "tags": {
+        "addr:country": "TR",
+        "addr:place": "ULUCINAR ILKOGRETIM OKULU",
+        "height": "3.00",
+        "man_made": "monitoring_station",
+        "monitoring:seismic_activity": "yes",
+        "name": "AFAD Kuvvetli Yer Hareketi İstasyonu",
+        "operator": "AFAD",
+        "recording:remote": "yes",
+        "ref": "3135",
+        "start_date": "2013-11-01 00:00:00.0",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1140079672,
+      "center": {
+        "lat": 36.4138307,
+        "lon": 35.8929527
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "cuisine": "coffee_shop;dessert",
+        "name": "PLEPO CO. cafe",
+        "outdoor_seating": "yes",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1148526198,
+      "center": {
+        "lat": 36.574173,
+        "lon": 36.131982
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Özel Bilfen İskenderun Lisesi",
+        "operator": "Milli Eğitim Bakanlığı",
+        "operator:short": "MEB",
+        "operator:type": "public",
+        "operator:wikidata": "Q1359675",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1519694407,
+      "lat": 36.3580928,
+      "lon": 35.8315319,
+      "tags": {
+        "name": "Orient Camping",
+        "tourism": "caravan_site",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5853558986,
+      "lat": 36.4127733,
+      "lon": 35.8865932,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Roza Ev Yemekleri",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7022244149,
+      "lat": 36.4355573,
+      "lon": 35.9131358,
+      "tags": {
+        "leisure": "resort",
+        "name": "İnci Tatil Köyü",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7874800830,
+      "lat": 36.4150679,
+      "lon": 35.8963939,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "Arsuz Adıyaman Çiğköfte&Kumru",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928788047,
+      "lat": 36.5620422,
+      "lon": 36.1302261,
+      "tags": {
+        "name": "Meryem Kırtasiye",
+        "shop": "stationery",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928806052,
+      "lat": 36.5647006,
+      "lon": 36.1288986,
+      "tags": {
+        "leisure": "stadium",
+        "name": "Karaağaç Stadı",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7928836863,
+      "lat": 36.5551591,
+      "lon": 36.1194386,
+      "tags": {
+        "name": "Torunlar Kirtasiye",
+        "shop": "stationery",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9103638511,
+      "lat": 36.4120561,
+      "lon": 35.8904457,
+      "tags": {
+        "name": "Edem Pastanesi",
+        "shop": "pastry",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9405780348,
+      "lat": 36.39865,
+      "lon": 35.8742,
+      "tags": {
+        "man_made": "survey_point",
+        "material": "bronze",
+        "name": "TUTGA Noktası ARSUZ",
+        "ref": "P35-G005",
+        "short_name": "ARS3",
+        "survey_point:structure": "pin",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13525024638,
+      "lat": 36.4819396,
+      "lon": 35.9867022,
+      "tags": {
+        "leisure": "marina",
+        "name": "Madenli Yat Limanı",
+        "seamark:harbour:category": "marina",
+        "seamark:type": "harbour",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265833449,
+      "center": {
+        "lat": 36.5668661,
+        "lon": 36.143188
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Murat Zelluh İlkokulu",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265856851,
+      "center": {
+        "lat": 36.563711,
+        "lon": 36.1379923
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Hatun İlkokulu",
+        "addr:district": "Arsuz",
+        "addr:city": "Hatay"
+      }
+    }
+  ]
+}
